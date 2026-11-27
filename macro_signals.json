@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-26T14:54:15+00:00",
+  "generated_at": "2026-11-27T14:51:36+00:00",
   "classification_method": "keyword rules",
   "sources": {
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 50.6777,
-      "rate_date": "2026-11-26",
+      "rate": 50.6955,
+      "rate_date": "2026-11-27",
       "reference_rate": 49.7892,
       "reference_date": "2026-10-27",
-      "change_pct": 1.78,
+      "change_pct": 1.82,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -106,6 +106,51 @@
       ],
       "value": null,
       "severity": "medium",
+      "headline": "No figure has been decided on the minimum wage; the decision has been postponed until July 16th - Cyprus Today - Bug\u00fcn K\u0131br\u0131s",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ2FKdnprRFo1dmFTMjlyeXBtb3lZd2NwM1R4eTlJWGNZUnNaTVZwc3hIS1hDZkVJbWtkZGt1aXV4WV9BcHJDVWhyekx6SkczbER4YkJKZk9TMmd4OC05aTRqSmppdGZ4XzVUUGNqelZxZUlEaUtCaWE0SUcwQWhUV3FOM3A4UQ?oc=5",
+      "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "matched_on": "minimum wage",
+      "method": "keyword rules"
+    },
+    {
+      "risk_factor": "Turkey minimum wage increase",
+      "materials": [
+        "PP",
+        "PA6",
+        "Steel"
+      ],
+      "value": null,
+      "severity": "medium",
+      "headline": "Interim increase in the minimum wage in the TRNC - Haberler.com",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWY4Ym1FTFh4SmVQdVRERnJvYlcxOFJDTTYwLWNFQXNTeE5qY1BUS1hPOVZwX0NpdVJhaGY5SWU4NThyVzl6NGJkUzRhSE9tdVRlMXU3UUc3SGVJU2dyZ1F6X0FUOXVITkxBUFFBWGhuNnUtVTFtX3FoQ2hUdWhiN3ZKZFVoVHNL?oc=5",
+      "published": "Thu, 16 Jul 2026 07:00:00 GMT",
+      "matched_on": "minimum wage",
+      "method": "keyword rules"
+    },
+    {
+      "risk_factor": "Turkey minimum wage increase",
+      "materials": [
+        "PP",
+        "PA6",
+        "Steel"
+      ],
+      "value": null,
+      "severity": "medium",
+      "headline": "Turkey raises minimum wage by 27 percent, drawing sharp political backlash - Turkish Minute",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY3VJWWwyQ2h5NWJrd3dacE5HdmlENWliWDQ3UUZjR1VOMlBVLXAtWEZnVUU1QVU0bXlPUHRPdlZfLThJQ3E2THRHSVRVQnF3cDkydDcySVczSnBuU0UyeTZHQkRhU1Bxa2JLckVSQ0YxOTZiZFNQbWJ6UDczNFdXT0o3NEx3S1lsNTVRR2Z6Wjh1YVhzM2ZEN0ticlViZWMzOE1IdGN4X1Z5eU4wMjlDWDNfbE5iUdIBuwFBVV95cUxNc3hFRU1PQUxEbkFUcjcxeVlWWno1dTN4QXlxZl9uNDFpcUlQdGotMTJQMDN3Yi05T09pX2pNQTZqVnNSdzR3ZmJMZWxpa0dHVVRSYThzTnpjazhjbTJYX2xYMFZsWHQ5dmR5R2h3dm9nUEdCNXl0QlVWOVpWX2RUVTkzNnFQSk5QTE9JeXRvMkpjcmNJZW8xUGZzOHRxOHpmT0I5blItS2Z2cjJwWmlmU3BSc3BPdzc2bU1j?oc=5",
+      "published": "Wed, 24 Dec 2025 08:00:00 GMT",
+      "matched_on": "minimum wage",
+      "method": "keyword rules"
+    },
+    {
+      "risk_factor": "Turkey minimum wage increase",
+      "materials": [
+        "PP",
+        "PA6",
+        "Steel"
+      ],
+      "value": null,
+      "severity": "medium",
       "headline": "T\u00fcrkiye hikes minimum wage by 27% for 2026 | Daily Sabah - Daily Sabah",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeEt5a3pUZ0xvRHN5TFpBTml4RmtLU2VqdklyOGVsVUlvdy1mczVjSHZjYTAzd0VodWNQeVltNEFjS2JnclZlTndhZ0xuWDZXYlpvMFA4bDJJTGlfNUR3eFNNN1lLaHp6b0h6bHVNSXhKQUxTNnFCZmJNcldWRzA4Z2gxTkRzcmlVTXQzYmhB0gGTAUFVX3lxTFAzclBHS29xMG8zalJEQ1p3dlVCVHpSSEkwV0tKMmpPdy0zak1YSmt4QUd3UUFROGNJc0dTbGVCZUNvX0ZTaTdQOHZQNjdVTnZJS3FzRUdPTXpTMzFFZ2Qzcm1nV3Zhb0tQNmwwLUVDeVlpQkw2VjBvRVNmSUt1ejlBeFdCbGs1TXlVb2ExMmRiQXpnQQ?oc=5",
       "published": "Tue, 23 Dec 2025 08:00:00 GMT",
@@ -121,40 +166,25 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Turkey Raises Minimum Wage by 27%, in Line With Expectations - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYnRWcjY3TDlBSElBc1cyeGdRbXlDNkxUOGg0SllpdThlSjBTMDVTOVpaZHhqbmhQV1pNM0FUNFZ3VDYyM0pBSnVySmNCNjN6a0lYeXYzMlpxNGNXZ2loTmt4d3JhdXNCWXB0WUVRcWVnUnIyb1hpS3hwVFhZNUpKWHJkWWU3dXR2T3lIWF93WlBPX2gwNUNjTmczX2UzY1VYZmwwLWpQcnprYjlPSEE?oc=5",
-      "published": "Tue, 23 Dec 2025 08:00:00 GMT",
+      "headline": "Turkey\u2019s hunger line nears 30,000 lira for family of 4 as minimum wage talks begin - Stockholm Center for Freedom",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFFXd3k4TTZzbzdBUXJ4TkJiQXR2dVpDYkNJQnl2SFdrdENveEUzdGtPZVNxQlk3Qnhzc2w0QjZDOHV3bXA1VThSYmRlWTRzTXlPQmdZWHllSXJJT3ZKRjdfVkl5UVhJNndSMXdXOUR4UFdlRFFaMEVqcjZrZDJMQThvR3JPcnR4dGhFOURjUjZYbWxhTm9VYl9ndGU2bVphN1dUN1RCSkg?oc=5",
+      "published": "Mon, 15 Dec 2025 08:00:00 GMT",
       "matched_on": "minimum wage",
       "method": "keyword rules"
     },
     {
-      "risk_factor": "Turkey minimum wage increase",
+      "risk_factor": "Geopolitical supply disruption",
       "materials": [
-        "PP",
+        "Steel",
         "PA6",
-        "Steel"
+        "PP"
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Australia lifts minimum wage by 4.75% as inflation reaccelerates - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDRoZ0FHRVNFczBrZkE0dWlUY2VrZ1p6RzBmd2pmRDFxbnNqLWloWjI2a3kwRXhqZ0RLTi1OUi10SkJtV05fQWRHbDZXR3Jhc1RCWXI5czM5Unk5SEMwSnFXNTltYnJOUno2SUtQdzJZQ3FITHJmeTNoWEJoVi1NWEFNRjdDUW52UU94S2NXYi1TZUQxMEJoZXpFTQ?oc=5",
-      "published": "Mon, 01 Jun 2026 07:00:00 GMT",
-      "matched_on": "minimum wage",
-      "method": "keyword rules"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": null,
-      "severity": "medium",
-      "headline": "Turkey announces 27% minimum wage hike for 2026 - Bianet",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXBJMDRKOE01Njdfb0VxQWdiYmVKU2JQM1NmVHgtOGt1eHB0OW9TeXF3MnNBbklkTHNiMGlnU3lfODBsVDloRnVvY01TTHUwckYwV2xlelZoWlFGbTRTMF9IVmplVUg3YjNzb2dodnNaaHU2Y2pOdGtjVVBLTGFnV0VYeGQ?oc=5",
-      "published": "Tue, 23 Dec 2025 08:00:00 GMT",
-      "matched_on": "minimum wage",
+      "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGY4QmpNU3c3T1NRb2k2LVo1LWZqOXhObklSMEs5SEJGRHFWSlk5NFVnTFpQSElPcXBYUTc4YTYxbnpXSW1zWERac2JleUYzV244WWZJMEdIYnptSGlyenU4U1h3QUhZVi1zRG1DWVp2dDRUb1NxX3FsZ2N2ZnhpZUdvblpVWnJMYkpXODhBZXpxOFVLcUlLZk9LTmJ4R0M3TXM3TGl0Y2o4WklLNTd0eEJ3MFZ3R1RjRkE?oc=5",
+      "published": "Tue, 21 Apr 2026 07:00:00 GMT",
+      "matched_on": "supply disruption",
       "method": "keyword rules"
     }
   ],
@@ -177,7 +207,7 @@
       "risk_factor": "Turkey minimum wage increase",
       "value": null,
       "severity": "medium",
-      "headline": "T\u00fcrkiye hikes minimum wage by 27% for 2026 | Daily Sabah - Daily Sabah",
+      "headline": "No figure has been decided on the minimum wage; the decision has been postponed until July 16th - Cyprus Today - Bug\u00fcn K\u0131br\u0131s",
       "method": "keyword rules"
     }
   }
