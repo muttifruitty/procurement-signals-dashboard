@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:38:59+00:00",
+  "generated_at": "2026-12-03T04:46:29+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,17 +67,17 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-01T23:38:59+00:00",
+    "generated_at": "2026-12-03T04:46:29+00:00",
     "classification_method": "keyword rules",
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 50.838,
-      "rate_date": "2026-12-01",
-      "reference_rate": 49.8644,
-      "reference_date": "2026-10-30",
-      "change_pct": 1.95,
+      "rate": 50.8592,
+      "rate_date": "2026-12-02",
+      "reference_rate": 49.9993,
+      "reference_date": "2026-11-03",
+      "change_pct": 1.72,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -140,33 +140,33 @@
         "method": "keyword rules"
       },
       {
-        "risk_factor": "Turkey minimum wage increase",
+        "risk_factor": "Geopolitical supply disruption",
         "materials": [
-          "PP",
+          "Steel",
           "PA6",
-          "Steel"
+          "PP"
         ],
         "value": null,
         "severity": "medium",
-        "headline": "T\u00fcrkiye set to kick off minimum wage negotiations for 2027 | Daily Sabah - Daily Sabah",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejVuck5mbVhTNFBRLVl0SlM3QkNlcTFFMV9neHY3MlU4MGlhUVRqQmQzV3oyT3BNWnFDOU1sTGpFVW01d0I2NTJBdkFxeWZBS09OWHR2VXBvVUdvby1DTzFQTHhmc0dCeXozVW5UX1BmTVhaSkc2ZzZZNjFnQUNkUjItUVduZWUyMlBrRGNPWlNNZWg4YnJGcjhmRzg1cGpFTzk1UtIBqgFBVV95cUxOX1NNbm9XeVAya1RVYkZfZGk4aS13bHlnZmRMUUczM1NoRGNnUnJaNk0ybk9lNWQ5bnVxLVViNjZvUDdjWUVtZnVQWXA3UWpfYTFlbnlsUmFlMmpyLUl0Q2VZOHpDaDY4SW1yeUZBZnVhVHgxS0JXNl92TUtDRHM0QWwyWWttMzVnLWZKQ21SZVR3ZnpGbDdmb2dzbU1qM0M4VHp3R3VxTkdidw?oc=5",
-        "published": "Mon, 30 Nov 2026 11:31:00 GMT",
-        "matched_on": "minimum wage",
+        "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGY4QmpNU3c3T1NRb2k2LVo1LWZqOXhObklSMEs5SEJGRHFWSlk5NFVnTFpQSElPcXBYUTc4YTYxbnpXSW1zWERac2JleUYzV244WWZJMEdIYnptSGlyenU4U1h3QUhZVi1zRG1DWVp2dDRUb1NxX3FsZ2N2ZnhpZUdvblpVWnJMYkpXODhBZXpxOFVLcUlLZk9LTmJ4R0M3TXM3TGl0Y2o4WklLNTd0eEJ3MFZ3R1RjRkE?oc=5",
+        "published": "Tue, 21 Apr 2026 07:00:00 GMT",
+        "matched_on": "supply disruption",
         "method": "keyword rules"
       },
       {
-        "risk_factor": "Turkey minimum wage increase",
+        "risk_factor": "Geopolitical supply disruption",
         "materials": [
-          "PP",
+          "Steel",
           "PA6",
-          "Steel"
+          "PP"
         ],
         "value": null,
         "severity": "medium",
-        "headline": "Turkey\u2019s minimum wage falls nearly 30 percent short of November hunger line - Turkish Minute",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODY3amw5cTMzeS1mbzVuRWlxMTBfc29SczVIQ2RscEFfS1pDUGg1VFJRYk42SElqVEQ4WmNST1NKWlhuX1VLcmZUZmlyelNEaUttUmFyR2xlUVljOF9fMlBFRENSMnNJLWVxd1VMOVNvVTBmZnRqcTlodU1PYnJ0Nm00R0ZMeFFCZ3lSN1h0ZkU5YmF2U1c1VDFoTkNKQnB6aGR4YkRBRXBUVjhZNFJVclZRT194S2_SAbwBQVVfeXFMUHlTN0NXQ1RRYy1QOGNuWldHdWJhRDRUWFpGRUJqRVFGcTUyWlJhTDVNd1VpSHFOSXM5MVVPZGJpWGh6QW9BZ2tRZmhQTVhiMXlKbERSczhZME9IVXF5aW44QlJQSXJ6dnNWenk0UVRRQ29wcllPY3JJRFlXTXBBb2R0MUxoTWd5R2JnMVpBS3lEVURndzRZWm55X3FPcmJqck1nTlM1X0dVZDNaVlpGWXJGaVlOWG5QWExqUmY?oc=5",
-        "published": "Mon, 30 Nov 2026 14:49:07 GMT",
-        "matched_on": "minimum wage",
+        "headline": "Chinese sanctions and their impact on European supply chains - Defence24.com",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaHd6OWoxdXRMcDNyelQ2V2hWeTc2QjdnZ2wzWnhBRlhRblpqeW54YWpnckRLekRBZmxOcERBOEw5dy1JQ3duMTdtdVRRbWhSOGJLQVN2WU1qNlN2YUg1U1YtZm1JMkE3dzZLb3oxcGFsQzZSWGp1UjYzOTFlZnJfMWtRLXFtSTYxV3hYOVhxNVdlbWZTMVpCZWdR?oc=5",
+        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+        "matched_on": "sanction",
         "method": "keyword rules"
       }
     ]
@@ -311,10 +311,10 @@
       "driver_value": "High severity",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Turkey minimum wage increase",
+        "risk_factor": "Geopolitical supply disruption",
         "value": null,
         "severity": "medium",
-        "headline": "T\u00fcrkiye set to kick off minimum wage negotiations for 2027 | Daily Sabah - Daily Sabah",
+        "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
         "method": "keyword rules"
       },
       "signal": "Delay",
