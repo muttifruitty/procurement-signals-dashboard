@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:49:42+00:00",
+  "generated_at": "2026-12-05T14:08:14+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,17 +67,17 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-04T05:49:42+00:00",
+    "generated_at": "2026-12-05T14:08:14+00:00",
     "classification_method": "keyword rules",
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 50.8851,
-      "rate_date": "2026-12-03",
-      "reference_rate": 50.026,
-      "reference_date": "2026-11-04",
-      "change_pct": 1.72,
+      "rate": 50.8999,
+      "rate_date": "2026-12-04",
+      "reference_rate": 50.0489,
+      "reference_date": "2026-11-05",
+      "change_pct": 1.7,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -105,8 +105,36 @@
         ],
         "value": null,
         "severity": "medium",
-        "headline": "Red Sea return could see container freight rates slump by 30% next year, warns analyst - TradeWinds News",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX0pkaWRtdjRKeWpma185bUtPS1U5WDBKaUdMeXcxZkhYT041ZUdxRktiSHhDU0E3a3dkNjdWLXYyZUdaZ2tGU2d4NGJUNkVaNEMzLTN4anB0eHBWNzFUSkFOZ29icXI5aTBqR0dXVi1RNUx4em5SYmFONTdYZks2ekVEcTJiTmpvdl9zV3VETlpySVhpVllOZ0RxWE1RUXJFRHF3aVMwMnNuZVJORlRIU3c1SFB0Z18yb1JSWGhrTWhYNFFpOHdmR2RxUjAwbGRRZDVaeA?oc=5",
+        "headline": "Hapag-Lloyd Profit Surges as Freight Rates Rise, Red Sea Services Return - gCaptain",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUml2X0p5WGZidXhoZ2JmUGtZNnNYcDZIcURGOVRJWTB6Q09uYkttckJTS3N3RVNBOWZQUGlwQWJQMWFqYUd2X09mdVZ6QWhhelpxLXFTQmhxSDdnU2FOVUdfbUdjU0RVWnB2ZVpvdGYtclhJd0k0aElKQ19UX0RxTmlsTGR2T3MwdnpER1hBZ21BaUVWZlg2Xw?oc=5",
+        "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+        "matched_on": "red sea",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Red Sea shipping disruption",
+        "materials": [
+          "PA6",
+          "PP"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5",
+        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "matched_on": "shipping disruption",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Red Sea shipping disruption",
+        "materials": [
+          "PA6",
+          "PP"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Ocean Traffic Returns to Near-Normal through Red Sea - SupplyChainBrain",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZC1zdUtVbENCQ3Q4bXVVeGI0UE16V0x0LXRsbzFMT1VmSzYwUlctTEpkeUVKMUlwc0RrZWlMXzRFU2lycHdERGU1RHVuU2Jsd3Y3aUxWVGJkUmh2MEY0dUMwOE5jaE1lT1FhVmhiVC1pTXBic2pHcVhaMEJ4dWIwenVnVldIcXp5SXNKUUM2TU5wdHpKV3RZVXhLa2d2S3FuSko2eUVZY1NqbzVSSjhvSE9SZ1U4QnNuS3VkVjkxaE5iZWJoRnltTmFobWI?oc=5",
         "published": "Tue, 10 Nov 2026 08:00:00 GMT",
         "matched_on": "red sea",
         "method": "keyword rules"
@@ -119,37 +147,9 @@
         ],
         "value": null,
         "severity": "medium",
-        "headline": "Port congestion and Red Sea risks keep container shipping under pressure - Kuehne+Nagel",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnFnVEpJd09lNUtPeEI0a0N1aGpZdTQwWlNLcm5EVm14TnVJMGJPb2xkYUN6WTRwYVgySmtQOWhtX1ZjR0VTRXVOWUV0Nkx4Q1ZySTVLUTlJR2RVRzczWUVjb1BrNFpacU1nNkp3UGV5N2dxYWpCX2RPVS1NdGZhMnRKYmNtRjNO?oc=5",
-        "published": "Fri, 21 Aug 2026 07:00:00 GMT",
-        "matched_on": "red sea",
-        "method": "keyword rules"
-      },
-      {
-        "risk_factor": "Red Sea shipping disruption",
-        "materials": [
-          "PA6",
-          "PP"
-        ],
-        "value": null,
-        "severity": "medium",
-        "headline": "Red Sea Container Shipping Return Gains Pace as Capacity Doubles: Xeneta - Ship & Bunker",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdkRGVjVYci1wOUpacWQ0djB6dGhmTXZ0U05YYVRYTGowN1BCb3pEQ3AxZzdzam9CYmtGNGoyNmlDSU1UaFFvaXNiZjRrN1hBeWlpQW5zUDRndUpBWFo2NW1KX2xNMTJlWVdIRjl6ZGZSSWJzdldISkR0bC1sTDRWZE5abURjZFNyY2JUR2hyOVZKVmRpZl96VGM2WUtYU1dYS2JBNU9NN0V0R3lnV1laZl9yR1VDZw?oc=5",
-        "published": "Mon, 19 Oct 2026 05:21:57 GMT",
-        "matched_on": "red sea",
-        "method": "keyword rules"
-      },
-      {
-        "risk_factor": "Red Sea shipping disruption",
-        "materials": [
-          "PA6",
-          "PP"
-        ],
-        "value": null,
-        "severity": "medium",
-        "headline": "Ocean freight market turns red hot, prompting freight rate rally - Scan Global Logistics",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYU5Cc0o3ZlBMSXlKMnVLOWJsUndjU2VJdnRaNnVlOHBvNnk0cHMzT3JQRlVzcmpLR0FuWVQyVFk1dF9RVlo0Vm1fUHM3STdqSzNWRzZRSEhtbFB0bjJJc0otNEtiM2d6VXF2YTdqVGVtcVdNWWp1dnRfVHExeEg3MVNYc2xFVHRVRWE2bEZ0NmlPUjZtbTBR?oc=5",
-        "published": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVpHaW13cnZXaFRqMjJoRVFqbURLclgzbjdxSk9sVjNDY3MyVTVRM1k1SmtTX1RCRTZNQU16bmxUVlIzM3hOazY3MTZvWVlub1ZVcEgzWkt4TzBlc0tiOFhLZ2lxWjUyVWJNbGdLZV93RmE0SWN0R2ctTDBpd0VDSWE4V1VWREJYSXh1UlZrcnk4c2JZLUVwMVl3c1dQQWdvcXJRcWp4b0xLNmtzY3QteW9EeVdMYU1la1U0VjhVTXNDUQ?oc=5",
+        "published": "Wed, 25 Nov 2026 04:00:13 GMT",
         "matched_on": "freight rate",
         "method": "keyword rules"
       },
