@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:08:14+00:00",
+  "generated_at": "2026-12-06T14:17:12+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,7 +67,7 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-05T14:08:14+00:00",
+    "generated_at": "2026-12-06T14:17:12+00:00",
     "classification_method": "keyword rules",
     "exchange_rate": {
       "available": true,
@@ -75,9 +75,9 @@
       "pair": "USD/TRY",
       "rate": 50.8999,
       "rate_date": "2026-12-04",
-      "reference_rate": 50.0489,
-      "reference_date": "2026-11-05",
-      "change_pct": 1.7,
+      "reference_rate": 50.0724,
+      "reference_date": "2026-11-06",
+      "change_pct": 1.65,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -119,38 +119,10 @@
         ],
         "value": null,
         "severity": "medium",
-        "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5",
-        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "matched_on": "shipping disruption",
-        "method": "keyword rules"
-      },
-      {
-        "risk_factor": "Red Sea shipping disruption",
-        "materials": [
-          "PA6",
-          "PP"
-        ],
-        "value": null,
-        "severity": "medium",
         "headline": "Ocean Traffic Returns to Near-Normal through Red Sea - SupplyChainBrain",
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZC1zdUtVbENCQ3Q4bXVVeGI0UE16V0x0LXRsbzFMT1VmSzYwUlctTEpkeUVKMUlwc0RrZWlMXzRFU2lycHdERGU1RHVuU2Jsd3Y3aUxWVGJkUmh2MEY0dUMwOE5jaE1lT1FhVmhiVC1pTXBic2pHcVhaMEJ4dWIwenVnVldIcXp5SXNKUUM2TU5wdHpKV3RZVXhLa2d2S3FuSko2eUVZY1NqbzVSSjhvSE9SZ1U4QnNuS3VkVjkxaE5iZWJoRnltTmFobWI?oc=5",
         "published": "Tue, 10 Nov 2026 08:00:00 GMT",
         "matched_on": "red sea",
-        "method": "keyword rules"
-      },
-      {
-        "risk_factor": "Red Sea shipping disruption",
-        "materials": [
-          "PA6",
-          "PP"
-        ],
-        "value": null,
-        "severity": "medium",
-        "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVpHaW13cnZXaFRqMjJoRVFqbURLclgzbjdxSk9sVjNDY3MyVTVRM1k1SmtTX1RCRTZNQU16bmxUVlIzM3hOazY3MTZvWVlub1ZVcEgzWkt4TzBlc0tiOFhLZ2lxWjUyVWJNbGdLZV93RmE0SWN0R2ctTDBpd0VDSWE4V1VWREJYSXh1UlZrcnk4c2JZLUVwMVl3c1dQQWdvcXJRcWp4b0xLNmtzY3QteW9EeVdMYU1la1U0VjhVTXNDUQ?oc=5",
-        "published": "Wed, 25 Nov 2026 04:00:13 GMT",
-        "matched_on": "freight rate",
         "method": "keyword rules"
       },
       {
@@ -165,6 +137,36 @@
         "headline": "T\u00fcrkiye set to kick off minimum wage negotiations for 2027 | Daily Sabah - Daily Sabah",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejVuck5mbVhTNFBRLVl0SlM3QkNlcTFFMV9neHY3MlU4MGlhUVRqQmQzV3oyT3BNWnFDOU1sTGpFVW01d0I2NTJBdkFxeWZBS09OWHR2VXBvVUdvby1DTzFQTHhmc0dCeXozVW5UX1BmTVhaSkc2ZzZZNjFnQUNkUjItUVduZWUyMlBrRGNPWlNNZWg4YnJGcjhmRzg1cGpFTzk1UtIBqgFBVV95cUxOX1NNbm9XeVAya1RVYkZfZGk4aS13bHlnZmRMUUczM1NoRGNnUnJaNk0ybk9lNWQ5bnVxLVViNjZvUDdjWUVtZnVQWXA3UWpfYTFlbnlsUmFlMmpyLUl0Q2VZOHpDaDY4SW1yeUZBZnVhVHgxS0JXNl92TUtDRHM0QWwyWWttMzVnLWZKQ21SZVR3ZnpGbDdmb2dzbU1qM0M4VHp3R3VxTkdidw?oc=5",
         "published": "Mon, 30 Nov 2026 11:31:00 GMT",
+        "matched_on": "minimum wage",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Turkey minimum wage increase",
+        "materials": [
+          "PP",
+          "PA6",
+          "Steel"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Process to set new minimum wage begins - H\u00fcrriyet Daily News",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZHUwWkFlWjM0cjF4S1h6ZkhpTFlIMHZIbU5zYm02bWlacXRTRENNeEZaV2FPcUV1RERqZ2VsaF9iMHZiXzVMVjdXYmpMTWhzTDRaTG1Qcl9HVVJoWjBhckZobGNsLXlfT0p6VGszTHdldklqYnNpdXRtSE1NcW5pN1dIdWd6dw?oc=5",
+        "published": "Thu, 03 Dec 2026 04:46:07 GMT",
+        "matched_on": "minimum wage",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Turkey minimum wage increase",
+        "materials": [
+          "PP",
+          "PA6",
+          "Steel"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Minimum wage commission to meet next week as T\u00fcrk-\u0130\u015f decision looms - hrme.economictimes.indiatimes.com",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOHdEU0o0Ull0VDV1ZkNwZV95WDNzRm80VXJrdEY0cHpDVExRSmRvYnlQUmtpZnc0d2dxQ3p1bnlfdzcyaW9ndm5ZOE8zZERYNEhKaVJqOFRYdWx4MDlxSk82XzNNRTFWaWJtblp4TF9VWkh1MXlOLW5Lc0ItMHpqN3BqczdiUkJWN3ZrZTk5V0RjNHpLT3FxMVFCNFhKTDFlbzJwN2dST3pBVGZiQm1fbXlGelN0RVI5UXFESV9jSDFydXNqWGJBU0FIdzHSAdIBQVVfeXFMTklsYldyQVFkYzVIUVRBNUZxbkZkRUR1eTM4aGQyMVFsR3BCRzdydnlZN3pXOU9PTG1RQmotSWF3ME14UEZjb2I3VlRMUzhYZmtwWW1qQkZQVWpNWTBRTVlQOEdkVGFaem11Nmk3VUsxSGo2b2NEUXlDajR3MG5zUFM5WXRIMkxXV0pQTXh1TS1GYVN4em5YV1lQQWZyY0tETXAxOUducl9QakdiRS1LUXZvVko1UXdid0JtOUJfZWtBNEhkY1QyZEoxRHNxWWlPOTV3?oc=5",
+        "published": "Wed, 02 Dec 2026 05:33:29 GMT",
         "matched_on": "minimum wage",
         "method": "keyword rules"
       }

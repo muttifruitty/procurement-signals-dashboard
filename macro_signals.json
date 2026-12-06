@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:08:14+00:00",
+  "generated_at": "2026-12-06T14:17:12+00:00",
   "classification_method": "keyword rules",
   "sources": {
     "exchange_rate": {
@@ -8,9 +8,9 @@
       "pair": "USD/TRY",
       "rate": 50.8999,
       "rate_date": "2026-12-04",
-      "reference_rate": 50.0489,
-      "reference_date": "2026-11-05",
-      "change_pct": 1.7,
+      "reference_rate": 50.0724,
+      "reference_date": "2026-11-06",
+      "change_pct": 1.65,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -22,7 +22,9 @@
         "polypropylene polyamide resin supply Europe",
         "export ban sanctions raw material supply disruption"
       ],
-      "unavailable_queries": [],
+      "unavailable_queries": [
+        "export ban sanctions raw material supply disruption"
+      ],
       "headlines_screened": 24
     }
   },
@@ -63,38 +65,10 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5",
-      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "matched_on": "shipping disruption",
-      "method": "keyword rules"
-    },
-    {
-      "risk_factor": "Red Sea shipping disruption",
-      "materials": [
-        "PA6",
-        "PP"
-      ],
-      "value": null,
-      "severity": "medium",
       "headline": "Ocean Traffic Returns to Near-Normal through Red Sea - SupplyChainBrain",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZC1zdUtVbENCQ3Q4bXVVeGI0UE16V0x0LXRsbzFMT1VmSzYwUlctTEpkeUVKMUlwc0RrZWlMXzRFU2lycHdERGU1RHVuU2Jsd3Y3aUxWVGJkUmh2MEY0dUMwOE5jaE1lT1FhVmhiVC1pTXBic2pHcVhaMEJ4dWIwenVnVldIcXp5SXNKUUM2TU5wdHpKV3RZVXhLa2d2S3FuSko2eUVZY1NqbzVSSjhvSE9SZ1U4QnNuS3VkVjkxaE5iZWJoRnltTmFobWI?oc=5",
       "published": "Tue, 10 Nov 2026 08:00:00 GMT",
       "matched_on": "red sea",
-      "method": "keyword rules"
-    },
-    {
-      "risk_factor": "Red Sea shipping disruption",
-      "materials": [
-        "PA6",
-        "PP"
-      ],
-      "value": null,
-      "severity": "medium",
-      "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVpHaW13cnZXaFRqMjJoRVFqbURLclgzbjdxSk9sVjNDY3MyVTVRM1k1SmtTX1RCRTZNQU16bmxUVlIzM3hOazY3MTZvWVlub1ZVcEgzWkt4TzBlc0tiOFhLZ2lxWjUyVWJNbGdLZV93RmE0SWN0R2ctTDBpd0VDSWE4V1VWREJYSXh1UlZrcnk4c2JZLUVwMVl3c1dQQWdvcXJRcWp4b0xLNmtzY3QteW9EeVdMYU1la1U0VjhVTXNDUQ?oc=5",
-      "published": "Wed, 25 Nov 2026 04:00:13 GMT",
-      "matched_on": "freight rate",
       "method": "keyword rules"
     },
     {
@@ -136,21 +110,6 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Turkey\u2019s minimum wage falls nearly 30 percent short of November hunger line - Turkish Minute",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQODY3amw5cTMzeS1mbzVuRWlxMTBfc29SczVIQ2RscEFfS1pDUGg1VFJRYk42SElqVEQ4WmNST1NKWlhuX1VLcmZUZmlyelNEaUttUmFyR2xlUVljOF9fMlBFRENSMnNJLWVxd1VMOVNvVTBmZnRqcTlodU1PYnJ0Nm00R0ZMeFFCZ3lSN1h0ZkU5YmF2U1c1VDFoTkNKQnB6aGR4YkRBRXBUVjhZNFJVclZRT194S2_SAbwBQVVfeXFMUHlTN0NXQ1RRYy1QOGNuWldHdWJhRDRUWFpGRUJqRVFGcTUyWlJhTDVNd1VpSHFOSXM5MVVPZGJpWGh6QW9BZ2tRZmhQTVhiMXlKbERSczhZME9IVXF5aW44QlJQSXJ6dnNWenk0UVRRQ29wcllPY3JJRFlXTXBBb2R0MUxoTWd5R2JnMVpBS3lEVURndzRZWm55X3FPcmJqck1nTlM1X0dVZDNaVlpGWXJGaVlOWG5QWExqUmY?oc=5",
-      "published": "Mon, 30 Nov 2026 14:49:07 GMT",
-      "matched_on": "minimum wage",
-      "method": "keyword rules"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": null,
-      "severity": "medium",
       "headline": "Minimum wage commission to meet next week as T\u00fcrk-\u0130\u015f decision looms - hrme.economictimes.indiatimes.com",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOHdEU0o0Ull0VDV1ZkNwZV95WDNzRm80VXJrdEY0cHpDVExRSmRvYnlQUmtpZnc0d2dxQ3p1bnlfdzcyaW9ndm5ZOE8zZERYNEhKaVJqOFRYdWx4MDlxSk82XzNNRTFWaWJtblp4TF9VWkh1MXlOLW5Lc0ItMHpqN3BqczdiUkJWN3ZrZTk5V0RjNHpLT3FxMVFCNFhKTDFlbzJwN2dST3pBVGZiQm1fbXlGelN0RVI5UXFESV9jSDFydXNqWGJBU0FIdzHSAdIBQVVfeXFMTklsYldyQVFkYzVIUVRBNUZxbkZkRUR1eTM4aGQyMVFsR3BCRzdydnlZN3pXOU9PTG1RQmotSWF3ME14UEZjb2I3VlRMUzhYZmtwWW1qQkZQVWpNWTBRTVlQOEdkVGFaem11Nmk3VUsxSGo2b2NEUXlDajR3MG5zUFM5WXRIMkxXV0pQTXh1TS1GYVN4em5YV1lQQWZyY0tETXAxOUducl9QakdiRS1LUXZvVko1UXdid0JtOUJfZWtBNEhkY1QyZEoxRHNxWWlPOTV3?oc=5",
       "published": "Wed, 02 Dec 2026 05:33:29 GMT",
@@ -169,6 +128,21 @@
       "headline": "Striking result from the minimum wage survey! Here is the requested figure - Haberler.com",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOamNxdHdzanNWYWh4UHNaSVY4bmd3cWFua2NMS3gwS2tsblVoQWZQbGRGWk81U1J0czFWVlNKSWlLWnRyeXlwa3E5S3ViV1I3V0hqdkhrUjh5TTVQb3pvODVtLWdLdFM3TzlEVVhRb0hVYml6V0FObFRvaG9seUZVVG14enUxdk1kMUE?oc=5",
       "published": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "matched_on": "minimum wage",
+      "method": "keyword rules"
+    },
+    {
+      "risk_factor": "Turkey minimum wage increase",
+      "materials": [
+        "PP",
+        "PA6",
+        "Steel"
+      ],
+      "value": null,
+      "severity": "medium",
+      "headline": "Minimum wage in the TRNC has been increased mid-year! The difference with Turkey is incredible - Haberler.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMzhlRnhvLWRVbFdGZ2xEd2dxOGx3WllsemtJWlFtcUk1TTU3aDV0b2YyVVQ3WVNUVzVKZUVGaUNRQUpWbl9ualZWOWp2WTR3RGJPWDJsb2pUZnRLU1hQNjAyY1FwbU5oaEJPN3JQMy1SbVVhWG83aGlSbzVVa2FwaWtvOGlDVEk?oc=5",
+      "published": "Fri, 17 Jul 2026 07:00:00 GMT",
       "matched_on": "minimum wage",
       "method": "keyword rules"
     }
