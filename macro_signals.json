@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-07T16:47:54+00:00",
+  "generated_at": "2026-12-08T16:28:13+00:00",
   "classification_method": "keyword rules",
   "sources": {
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.0205,
-      "rate_date": "2026-12-07",
+      "rate": 51.0468,
+      "rate_date": "2026-12-08",
       "reference_rate": 50.0724,
       "reference_date": "2026-11-06",
-      "change_pct": 1.89,
+      "change_pct": 1.95,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -49,20 +49,6 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Suez Canal receipts recover but stay less than half their 2023 peak - Daily Voice Of Asia",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmdyc3JXRjRsX00zT2RjMERQRmxBejNlX2ktdU9GcHRSaFcyZ2JxX0xMWUxFaFFHcXQyLXBCUm5EZnAydmlvbDBNa2JtNUJuVWlhR3duai0teW5pbklvSjJXSGY2S01VczhETlBfbDlwQ3djZVNwS0x4aExnQzNnQWtUUl9RNXMtU01MTko3SGd6QVhEa18yQjJFZHdvY2M?oc=5",
-      "published": "Mon, 07 Dec 2026 14:13:14 GMT",
-      "matched_on": "suez",
-      "method": "keyword rules"
-    },
-    {
-      "risk_factor": "Red Sea shipping disruption",
-      "materials": [
-        "PA6",
-        "PP"
-      ],
-      "value": null,
-      "severity": "medium",
       "headline": "Hapag-Lloyd Profit Surges as Freight Rates Rise, Red Sea Services Return - gCaptain",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUml2X0p5WGZidXhoZ2JmUGtZNnNYcDZIcURGOVRJWTB6Q09uYkttckJTS3N3RVNBOWZQUGlwQWJQMWFqYUd2X09mdVZ6QWhhelpxLXFTQmhxSDdnU2FOVUdfbUdjU0RVWnB2ZVpvdGYtclhJd0k0aElKQ19UX0RxTmlsTGR2T3MwdnpER1hBZ21BaUVWZlg2Xw?oc=5",
       "published": "Fri, 13 Nov 2026 08:00:00 GMT",
@@ -77,10 +63,24 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5",
-      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "matched_on": "shipping disruption",
+      "headline": "Suez Canal receipts recover but stay less than half their 2023 peak - Daily Voice Of Asia",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmdyc3JXRjRsX00zT2RjMERQRmxBejNlX2ktdU9GcHRSaFcyZ2JxX0xMWUxFaFFHcXQyLXBCUm5EZnAydmlvbDBNa2JtNUJuVWlhR3duai0teW5pbklvSjJXSGY2S01VczhETlBfbDlwQ3djZVNwS0x4aExnQzNnQWtUUl9RNXMtU01MTko3SGd6QVhEa18yQjJFZHdvY2M?oc=5",
+      "published": "Tue, 08 Dec 2026 05:48:55 GMT",
+      "matched_on": "suez",
+      "method": "keyword rules"
+    },
+    {
+      "risk_factor": "Red Sea shipping disruption",
+      "materials": [
+        "PA6",
+        "PP"
+      ],
+      "value": null,
+      "severity": "medium",
+      "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVpHaW13cnZXaFRqMjJoRVFqbURLclgzbjdxSk9sVjNDY3MyVTVRM1k1SmtTX1RCRTZNQU16bmxUVlIzM3hOazY3MTZvWVlub1ZVcEgzWkt4TzBlc0tiOFhLZ2lxWjUyVWJNbGdLZV93RmE0SWN0R2ctTDBpd0VDSWE4V1VWREJYSXh1UlZrcnk4c2JZLUVwMVl3c1dQQWdvcXJRcWp4b0xLNmtzY3QteW9EeVdMYU1la1U0VjhVTXNDUQ?oc=5",
+      "published": "Wed, 25 Nov 2026 04:00:13 GMT",
+      "matched_on": "freight rate",
       "method": "keyword rules"
     },
     {
