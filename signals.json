@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:45:43+00:00",
+  "generated_at": "2026-12-10T20:43:10+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,17 +67,17 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-09T18:45:43+00:00",
+    "generated_at": "2026-12-10T20:43:10+00:00",
     "classification_method": "keyword rules",
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.0695,
-      "rate_date": "2026-12-09",
-      "reference_rate": 50.178,
-      "reference_date": "2026-11-09",
-      "change_pct": 1.78,
+      "rate": 51.0954,
+      "rate_date": "2026-12-10",
+      "reference_rate": 50.1981,
+      "reference_date": "2026-11-10",
+      "change_pct": 1.79,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -105,6 +105,20 @@
         ],
         "value": null,
         "severity": "medium",
+        "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5",
+        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+        "matched_on": "shipping disruption",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Red Sea shipping disruption",
+        "materials": [
+          "PA6",
+          "PP"
+        ],
+        "value": null,
+        "severity": "medium",
         "headline": "Hapag-Lloyd Profit Surges as Freight Rates Rise, Red Sea Services Return - gCaptain",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUml2X0p5WGZidXhoZ2JmUGtZNnNYcDZIcURGOVRJWTB6Q09uYkttckJTS3N3RVNBOWZQUGlwQWJQMWFqYUd2X09mdVZ6QWhhelpxLXFTQmhxSDdnU2FOVUdfbUdjU0RVWnB2ZVpvdGYtclhJd0k0aElKQ19UX0RxTmlsTGR2T3MwdnpER1hBZ21BaUVWZlg2Xw?oc=5",
         "published": "Fri, 13 Nov 2026 08:00:00 GMT",
@@ -119,9 +133,9 @@
         ],
         "value": null,
         "severity": "medium",
-        "headline": "Ocean freight market turns red hot, prompting freight rate rally - Scan Global Logistics",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYU5Cc0o3ZlBMSXlKMnVLOWJsUndjU2VJdnRaNnVlOHBvNnk0cHMzT3JQRlVzcmpLR0FuWVQyVFk1dF9RVlo0Vm1fUHM3STdqSzNWRzZRSEhtbFB0bjJJc0otNEtiM2d6VXF2YTdqVGVtcVdNWWp1dnRfVHExeEg3MVNYc2xFVHRVRWE2bEZ0NmlPUjZtbTBR?oc=5",
-        "published": "Wed, 08 Jul 2026 07:00:00 GMT",
+        "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVpHaW13cnZXaFRqMjJoRVFqbURLclgzbjdxSk9sVjNDY3MyVTVRM1k1SmtTX1RCRTZNQU16bmxUVlIzM3hOazY3MTZvWVlub1ZVcEgzWkt4TzBlc0tiOFhLZ2lxWjUyVWJNbGdLZV93RmE0SWN0R2ctTDBpd0VDSWE4V1VWREJYSXh1UlZrcnk4c2JZLUVwMVl3c1dQQWdvcXJRcWp4b0xLNmtzY3QteW9EeVdMYU1la1U0VjhVTXNDUQ?oc=5",
+        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
         "matched_on": "freight rate",
         "method": "keyword rules"
       },
@@ -149,24 +163,9 @@
         ],
         "value": null,
         "severity": "medium",
-        "headline": "T\u00fcrkiye opens 2027 minimum wage negotiations - H\u00fcrriyet Daily News",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3RMNjR1UnN0Mmw5TjZJalJVYjExOGJRdHdwMkJKZW42Q18xYVNpRjNTR3FBUEM0RWZIUmJ6V2o5S0l0dUY5QlhsNWlaRDcyVmtzR2RjVEZKMmd3b0dCQVRLV09ydEprTC1WU0RxUHFUeEdxNDNyZzMweks0U3ZSeTBTSHk2QWpjSHFkNjNB?oc=5",
-        "published": "Wed, 09 Dec 2026 07:45:14 GMT",
-        "matched_on": "minimum wage",
-        "method": "keyword rules"
-      },
-      {
-        "risk_factor": "Turkey minimum wage increase",
-        "materials": [
-          "PP",
-          "PA6",
-          "Steel"
-        ],
-        "value": null,
-        "severity": "medium",
-        "headline": "2027 Minimum Wage Talks Begin: Five Scenarios Ranging from 28.4% to 35% on the Table - BigGo Finance",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwam50MjB1bmRmVjQybDVFNkQyc1dmV3JkaUhXcnA0c3p5RzVqM25IcEJCNU5qeE5ndHdubW9YbVo5NDFLd3plX1pqaEVFSEtOTXNrOGhWSDZzZGU4NWFTNUR3emJwMHFNdjN0cElpX0YwUVNhdnc?oc=5",
-        "published": "Wed, 09 Dec 2026 07:25:00 GMT",
+        "headline": "Turkey begins sensitive talks required to set 2027 minimum wage - IntelliNews",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlVYMkZZOXUyeDQydnpIU3UtZExDZ0xDRlhFOWFkQzc2a09hZU0wNFNRZGNvUXM3SmRmakFZdVk1WDlWaGRhWVQ4QVFJbnBoOEdvVERaN2xFbEhmX3ZlTWJOUnFFTlp0U2ViUnZkUjVkS3NOaHBYczJGX0xwNkNheGxHbWJydHA0MUdjXzBtZ0tweUdkMXRZ?oc=5",
+        "published": "Wed, 09 Dec 2026 23:27:35 GMT",
         "matched_on": "minimum wage",
         "method": "keyword rules"
       }
