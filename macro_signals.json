@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-10T20:43:10+00:00",
+  "generated_at": "2026-12-11T21:50:30+00:00",
   "classification_method": "keyword rules",
   "sources": {
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.0954,
-      "rate_date": "2026-12-10",
-      "reference_rate": 50.1981,
-      "reference_date": "2026-11-10",
-      "change_pct": 1.79,
+      "rate": 51.1107,
+      "rate_date": "2026-12-11",
+      "reference_rate": 50.2282,
+      "reference_date": "2026-11-11",
+      "change_pct": 1.76,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -63,6 +63,20 @@
       ],
       "value": null,
       "severity": "medium",
+      "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRVBwMWVxbFNyS2UwSGYzTXFROUt0cERQdjlmaVNVcjJmb3JTbVptaUNGQTN3TXlaNjZHVzZZekpwV0VPUk5uZW9kMkgtcXZwOG5hN1lmNzJ1OEl0WTB1bG12VmlmLUlQQTEyVGZzWjRaSllpcHBtdjhEeWNsSE5hRENXRDc5MzFYdUhXS2NmRG16NzZIdFI1emRZZjZhdlplWmowbF9GOE1qTjFyZy13Y1Bta0gwSFh4MEt2U0dmck5fWW9NbkhWWDB4R3BvNjhqcFRZdmh5RXduX3FuMm5MemZGYw?oc=5",
+      "published": "Thu, 05 Nov 2026 12:25:01 GMT",
+      "matched_on": "red sea",
+      "method": "keyword rules"
+    },
+    {
+      "risk_factor": "Red Sea shipping disruption",
+      "materials": [
+        "PA6",
+        "PP"
+      ],
+      "value": null,
+      "severity": "medium",
       "headline": "Hapag-Lloyd Profit Surges as Freight Rates Rise, Red Sea Services Return - gCaptain",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUml2X0p5WGZidXhoZ2JmUGtZNnNYcDZIcURGOVRJWTB6Q09uYkttckJTS3N3RVNBOWZQUGlwQWJQMWFqYUd2X09mdVZ6QWhhelpxLXFTQmhxSDdnU2FOVUdfbUdjU0RVWnB2ZVpvdGYtclhJd0k0aElKQ19UX0RxTmlsTGR2T3MwdnpER1hBZ21BaUVWZlg2Xw?oc=5",
       "published": "Fri, 13 Nov 2026 08:00:00 GMT",
@@ -77,9 +91,9 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVpHaW13cnZXaFRqMjJoRVFqbURLclgzbjdxSk9sVjNDY3MyVTVRM1k1SmtTX1RCRTZNQU16bmxUVlIzM3hOazY3MTZvWVlub1ZVcEgzWkt4TzBlc0tiOFhLZ2lxWjUyVWJNbGdLZV93RmE0SWN0R2ctTDBpd0VDSWE4V1VWREJYSXh1UlZrcnk4c2JZLUVwMVl3c1dQQWdvcXJRcWp4b0xLNmtzY3QteW9EeVdMYU1la1U0VjhVTXNDUQ?oc=5",
-      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "headline": "Ocean freight market turns red hot, prompting freight rate rally - Scan Global Logistics",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYU5Cc0o3ZlBMSXlKMnVLOWJsUndjU2VJdnRaNnVlOHBvNnk0cHMzT3JQRlVzcmpLR0FuWVQyVFk1dF9RVlo0Vm1fUHM3STdqSzNWRzZRSEhtbFB0bjJJc0otNEtiM2d6VXF2YTdqVGVtcVdNWWp1dnRfVHExeEg3MVNYc2xFVHRVRWE2bEZ0NmlPUjZtbTBR?oc=5",
+      "published": "Wed, 08 Jul 2026 07:00:00 GMT",
       "matched_on": "freight rate",
       "method": "keyword rules"
     },
@@ -152,9 +166,9 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "All eyes are on the minimum wage increase! There are 3 separate options on the table. - Haberler.com",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM3R1ZUZuQWFsd3FSdVFBUVRNWWlHS3hmek1mOGo4Ym1zdFlIT1Z0aUZuRXR4UnN6b0h6eDNuc1hOemxjSjJhMTlSLUJxay1kYV9zMTZxSkJXOHg1eHY5ZmZkSXppOVoyTjRzajBsRkYtZDhGMVFQU1BrV3BhOXlaN25KYUhkY3M?oc=5",
-      "published": "Wed, 09 Dec 2026 08:25:11 GMT",
+      "headline": "T\u00fcrkiye set to kick off minimum wage negotiations for 2027 - Daily Sabah",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejVuck5mbVhTNFBRLVl0SlM3QkNlcTFFMV9neHY3MlU4MGlhUVRqQmQzV3oyT3BNWnFDOU1sTGpFVW01d0I2NTJBdkFxeWZBS09OWHR2VXBvVUdvby1DTzFQTHhmc0dCeXozVW5UX1BmTVhaSkc2ZzZZNjFnQUNkUjItUVduZWUyMlBrRGNPWlNNZWg4YnJGcjhmRzg1cGpFTzk1Ug?oc=5",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
       "matched_on": "minimum wage",
       "method": "keyword rules"
     },
@@ -167,9 +181,9 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "T\u00fcrkiye set to kick off minimum wage negotiations for 2027 | Daily Sabah - Daily Sabah",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejVuck5mbVhTNFBRLVl0SlM3QkNlcTFFMV9neHY3MlU4MGlhUVRqQmQzV3oyT3BNWnFDOU1sTGpFVW01d0I2NTJBdkFxeWZBS09OWHR2VXBvVUdvby1DTzFQTHhmc0dCeXozVW5UX1BmTVhaSkc2ZzZZNjFnQUNkUjItUVduZWUyMlBrRGNPWlNNZWg4YnJGcjhmRzg1cGpFTzk1UtIBqgFBVV95cUxOX1NNbm9XeVAya1RVYkZfZGk4aS13bHlnZmRMUUczM1NoRGNnUnJaNk0ybk9lNWQ5bnVxLVViNjZvUDdjWUVtZnVQWXA3UWpfYTFlbnlsUmFlMmpyLUl0Q2VZOHpDaDY4SW1yeUZBZnVhVHgxS0JXNl92TUtDRHM0QWwyWWttMzVnLWZKQ21SZVR3ZnpGbDdmb2dzbU1qM0M4VHp3R3VxTkdidw?oc=5",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "headline": "All eyes are on the minimum wage increase! There are 3 separate options on the table. - Haberler.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM3R1ZUZuQWFsd3FSdVFBUVRNWWlHS3hmek1mOGo4Ym1zdFlIT1Z0aUZuRXR4UnN6b0h6eDNuc1hOemxjSjJhMTlSLUJxay1kYV9zMTZxSkJXOHg1eHY5ZmZkSXppOVoyTjRzajBsRkYtZDhGMVFQU1BrV3BhOXlaN25KYUhkY3M?oc=5",
+      "published": "Wed, 09 Dec 2026 08:25:11 GMT",
       "matched_on": "minimum wage",
       "method": "keyword rules"
     },
