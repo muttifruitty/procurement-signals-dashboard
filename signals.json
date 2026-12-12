@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:50:30+00:00",
+  "generated_at": "2026-12-12T20:32:33+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,7 +67,7 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-11T21:50:30+00:00",
+    "generated_at": "2026-12-12T20:32:33+00:00",
     "classification_method": "keyword rules",
     "exchange_rate": {
       "available": true,
@@ -75,9 +75,9 @@
       "pair": "USD/TRY",
       "rate": 51.1107,
       "rate_date": "2026-12-11",
-      "reference_rate": 50.2282,
-      "reference_date": "2026-11-11",
-      "change_pct": 1.76,
+      "reference_rate": 50.2595,
+      "reference_date": "2026-11-12",
+      "change_pct": 1.69,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -119,10 +119,10 @@
         ],
         "value": null,
         "severity": "medium",
-        "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRVBwMWVxbFNyS2UwSGYzTXFROUt0cERQdjlmaVNVcjJmb3JTbVptaUNGQTN3TXlaNjZHVzZZekpwV0VPUk5uZW9kMkgtcXZwOG5hN1lmNzJ1OEl0WTB1bG12VmlmLUlQQTEyVGZzWjRaSllpcHBtdjhEeWNsSE5hRENXRDc5MzFYdUhXS2NmRG16NzZIdFI1emRZZjZhdlplWmowbF9GOE1qTjFyZy13Y1Bta0gwSFh4MEt2U0dmck5fWW9NbkhWWDB4R3BvNjhqcFRZdmh5RXduX3FuMm5MemZGYw?oc=5",
-        "published": "Thu, 05 Nov 2026 12:25:01 GMT",
-        "matched_on": "red sea",
+        "headline": "Ningbo\u2013Middle East freight rates surge 453.5% YoY as container shipping enters a two-speed market - Container News",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVpHaW13cnZXaFRqMjJoRVFqbURLclgzbjdxSk9sVjNDY3MyVTVRM1k1SmtTX1RCRTZNQU16bmxUVlIzM3hOazY3MTZvWVlub1ZVcEgzWkt4TzBlc0tiOFhLZ2lxWjUyVWJNbGdLZV93RmE0SWN0R2ctTDBpd0VDSWE4V1VWREJYSXh1UlZrcnk4c2JZLUVwMVl3c1dQQWdvcXJRcWp4b0xLNmtzY3QteW9EeVdMYU1la1U0VjhVTXNDUQ?oc=5",
+        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "matched_on": "freight rate",
         "method": "keyword rules"
       },
       {
@@ -147,10 +147,10 @@
         ],
         "value": null,
         "severity": "medium",
-        "headline": "Ocean freight market turns red hot, prompting freight rate rally - Scan Global Logistics",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYU5Cc0o3ZlBMSXlKMnVLOWJsUndjU2VJdnRaNnVlOHBvNnk0cHMzT3JQRlVzcmpLR0FuWVQyVFk1dF9RVlo0Vm1fUHM3STdqSzNWRzZRSEhtbFB0bjJJc0otNEtiM2d6VXF2YTdqVGVtcVdNWWp1dnRfVHExeEg3MVNYc2xFVHRVRWE2bEZ0NmlPUjZtbTBR?oc=5",
-        "published": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "matched_on": "freight rate",
+        "headline": "News Gemini carriers target complete return to Suez transits by mid-January - The Loadstar",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkZfdmlTMl9OU3NReFRyQ2JtWEdFc2RXUDNPdkJRNkUzUG44dHlsVzVMYUxVejBxQkdOaHk3QjdMNGlRRjhhTWI2OEdMeEhIYUVObFJ4NERDa0h5bVZGUFJmVUc3RlVTcjhDOFpYWV9ZazJYbWdRMWkzMGFXT2RydnpXblAtZGJlVHVXUllvQjlody1jSkZxXzlSZw?oc=5",
+        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+        "matched_on": "suez",
         "method": "keyword rules"
       },
       {
