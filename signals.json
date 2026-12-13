@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:32:33+00:00",
+  "generated_at": "2026-12-13T19:49:14+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,7 +67,7 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-12T20:32:33+00:00",
+    "generated_at": "2026-12-13T19:49:13+00:00",
     "classification_method": "keyword rules",
     "exchange_rate": {
       "available": true,
@@ -75,9 +75,9 @@
       "pair": "USD/TRY",
       "rate": 51.1107,
       "rate_date": "2026-12-11",
-      "reference_rate": 50.2595,
-      "reference_date": "2026-11-12",
-      "change_pct": 1.69,
+      "reference_rate": 50.283,
+      "reference_date": "2026-11-13",
+      "change_pct": 1.65,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -133,9 +133,9 @@
         ],
         "value": null,
         "severity": "medium",
-        "headline": "Hapag-Lloyd Profit Surges as Freight Rates Rise, Red Sea Services Return - gCaptain",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUml2X0p5WGZidXhoZ2JmUGtZNnNYcDZIcURGOVRJWTB6Q09uYkttckJTS3N3RVNBOWZQUGlwQWJQMWFqYUd2X09mdVZ6QWhhelpxLXFTQmhxSDdnU2FOVUdfbUdjU0RVWnB2ZVpvdGYtclhJd0k0aElKQ19UX0RxTmlsTGR2T3MwdnpER1hBZ21BaUVWZlg2Xw?oc=5",
-        "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+        "headline": "Red Sea return could see container freight rates slump by 30% next year, warns analyst - TradeWinds News",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX0pkaWRtdjRKeWpma185bUtPS1U5WDBKaUdMeXcxZkhYT041ZUdxRktiSHhDU0E3a3dkNjdWLXYyZUdaZ2tGU2d4NGJUNkVaNEMzLTN4anB0eHBWNzFUSkFOZ29icXI5aTBqR0dXVi1RNUx4em5SYmFONTdYZks2ekVEcTJiTmpvdl9zV3VETlpySVhpVllOZ0RxWE1RUXJFRHF3aVMwMnNuZVJORlRIU3c1SFB0Z18yb1JSWGhrTWhYNFFpOHdmR2RxUjAwbGRRZDVaeA?oc=5",
+        "published": "Tue, 10 Nov 2026 08:00:00 GMT",
         "matched_on": "red sea",
         "method": "keyword rules"
       },
@@ -147,10 +147,10 @@
         ],
         "value": null,
         "severity": "medium",
-        "headline": "News Gemini carriers target complete return to Suez transits by mid-January - The Loadstar",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkZfdmlTMl9OU3NReFRyQ2JtWEdFc2RXUDNPdkJRNkUzUG44dHlsVzVMYUxVejBxQkdOaHk3QjdMNGlRRjhhTWI2OEdMeEhIYUVObFJ4NERDa0h5bVZGUFJmVUc3RlVTcjhDOFpYWV9ZazJYbWdRMWkzMGFXT2RydnpXblAtZGJlVHVXUllvQjlody1jSkZxXzlSZw?oc=5",
-        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-        "matched_on": "suez",
+        "headline": "Hapag-Lloyd Profit Surges as Freight Rates Rise, Red Sea Services Return - gCaptain",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUml2X0p5WGZidXhoZ2JmUGtZNnNYcDZIcURGOVRJWTB6Q09uYkttckJTS3N3RVNBOWZQUGlwQWJQMWFqYUd2X09mdVZ6QWhhelpxLXFTQmhxSDdnU2FOVUdfbUdjU0RVWnB2ZVpvdGYtclhJd0k0aElKQ19UX0RxTmlsTGR2T3MwdnpER1hBZ21BaUVWZlg2Xw?oc=5",
+        "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+        "matched_on": "red sea",
         "method": "keyword rules"
       },
       {
@@ -162,8 +162,8 @@
         ],
         "value": null,
         "severity": "medium",
-        "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation | Daily Sabah - Daily Sabah",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F0gG0AUFVX3lxTE5vYmx6NjY3ZG1ER25kYVZDT0JoeDk3NzdpQ3VTMlRvNjdhWXAxLWRLZTBaY1JuQmlWTHA5QnpzMkxZcFN6SnFwMklRSDlxWXVueEUtRF8wdHg2clRnY2ZZVGpfZlNLdElPS0JzXzhhUkoxaDROWUNENFhTN015eERjTHdqYXR1a2IxQVNRcTl6T0VXaFhWcVF0VXIyVnlLbHhLUC1DWFJ1N3JrT2tGT3V1NXNYcg?oc=5",
+        "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation - Daily Sabah",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F?oc=5",
         "published": "Wed, 09 Dec 2026 12:44:00 GMT",
         "matched_on": "minimum wage",
         "method": "keyword rules"
@@ -313,7 +313,7 @@
         "risk_factor": "Turkey minimum wage increase",
         "value": null,
         "severity": "medium",
-        "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation | Daily Sabah - Daily Sabah",
+        "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation - Daily Sabah",
         "method": "keyword rules"
       },
       "signal": "Delay",
