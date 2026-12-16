@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T00:59:06+00:00",
+  "generated_at": "2026-12-16T15:53:10+00:00",
   "classification_method": "keyword rules",
   "sources": {
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.2554,
-      "rate_date": "2026-12-15",
+      "rate": 51.2805,
+      "rate_date": "2026-12-16",
       "reference_rate": 50.3942,
       "reference_date": "2026-11-16",
-      "change_pct": 1.71,
+      "change_pct": 1.76,
       "lookback_days": 30,
       "is_risk": false
     },
@@ -22,8 +22,11 @@
         "polypropylene polyamide resin supply Europe",
         "export ban sanctions raw material supply disruption"
       ],
-      "unavailable_queries": [],
-      "headlines_screened": 24
+      "unavailable_queries": [
+        "Turkey minimum wage decision",
+        "polypropylene polyamide resin supply Europe"
+      ],
+      "headlines_screened": 18
     }
   },
   "findings": [
@@ -77,9 +80,9 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Shippers bear the brunt, as Red Sea crisis escalates - Maritime Gateway",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTjlZZlRnbmdkdEpDSVc2NHZaTXZfaXhuc2Z4eGZuUGkwemVaY0RqdVRpZWV3Vkgyb2hFcGpjakZPeXM4SE5wYnA5eTRTTlZhUXhnaXZfbUtFMjcwRWN5UlUxUkI2bVppSVpkbDF5a3FaWWZUMkJEY2x3Mm53YlJJc2pSQWwzdGxicDFrRXFRYy1XQQ?oc=5",
-      "published": "Sun, 13 Dec 2026 18:17:50 GMT",
+      "headline": "Hapag-Lloyd Profit Surges as Freight Rates Rise, Red Sea Services Return - gCaptain",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUml2X0p5WGZidXhoZ2JmUGtZNnNYcDZIcURGOVRJWTB6Q09uYkttckJTS3N3RVNBOWZQUGlwQWJQMWFqYUd2X09mdVZ6QWhhelpxLXFTQmhxSDdnU2FOVUdfbUdjU0RVWnB2ZVpvdGYtclhJd0k0aElKQ19UX0RxTmlsTGR2T3MwdnpER1hBZ21BaUVWZlg2Xw?oc=5",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
       "matched_on": "red sea",
       "method": "keyword rules"
     },
@@ -91,100 +94,10 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Hapag-Lloyd Profit Surges as Freight Rates Rise, Red Sea Services Return - gCaptain",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUml2X0p5WGZidXhoZ2JmUGtZNnNYcDZIcURGOVRJWTB6Q09uYkttckJTS3N3RVNBOWZQUGlwQWJQMWFqYUd2X09mdVZ6QWhhelpxLXFTQmhxSDdnU2FOVUdfbUdjU0RVWnB2ZVpvdGYtclhJd0k0aElKQ19UX0RxTmlsTGR2T3MwdnpER1hBZ21BaUVWZlg2Xw?oc=5",
-      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "headline": "Shippers bear the brunt, as Red Sea crisis escalates - Maritime Gateway",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTjlZZlRnbmdkdEpDSVc2NHZaTXZfaXhuc2Z4eGZuUGkwemVaY0RqdVRpZWV3Vkgyb2hFcGpjakZPeXM4SE5wYnA5eTRTTlZhUXhnaXZfbUtFMjcwRWN5UlUxUkI2bVppSVpkbDF5a3FaWWZUMkJEY2x3Mm53YlJJc2pSQWwzdGxicDFrRXFRYy1XQQ?oc=5",
+      "published": "Sun, 13 Dec 2026 18:17:50 GMT",
       "matched_on": "red sea",
-      "method": "keyword rules"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": null,
-      "severity": "medium",
-      "headline": "Businesses warned against price hikes as T\u00fcrkiye's minimum wage talks go on - Daily Sabah",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNclVLZXpGVGdVN3lYU0ZKY3JrengwRVBHY3VyZU85VDJpZXhnOWJyYjc1VFJMNEtzNzBNYmdHd3NTUENTbFZmT3FvUHJXeVVsSkxGXzUtcFZtYklvR3dTamYxYTltNm9WMnhrdFhsc1JmZzNwVVNOQ00xTnBiTW05SEhKV2JKU3RWLTBkSDlEaE1wMXR0S3p5WkhFdUlPcmZVT2RON3BKejA2b2hVTmxpcTlNb044QVo4YUE?oc=5",
-      "published": "Mon, 14 Dec 2026 11:15:00 GMT",
-      "matched_on": "minimum wage",
-      "method": "keyword rules"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": null,
-      "severity": "medium",
-      "headline": "T\u00fcrkiye opens 2027 minimum wage negotiations - H\u00fcrriyet Daily News",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3RMNjR1UnN0Mmw5TjZJalJVYjExOGJRdHdwMkJKZW42Q18xYVNpRjNTR3FBUEM0RWZIUmJ6V2o5S0l0dUY5QlhsNWlaRDcyVmtzR2RjVEZKMmd3b0dCQVRLV09ydEprTC1WU0RxUHFUeEdxNDNyZzMweks0U3ZSeTBTSHk2QWpjSHFkNjNB?oc=5",
-      "published": "Wed, 09 Dec 2026 07:45:14 GMT",
-      "matched_on": "minimum wage",
-      "method": "keyword rules"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": null,
-      "severity": "medium",
-      "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation - Daily Sabah",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F?oc=5",
-      "published": "Wed, 09 Dec 2026 12:44:00 GMT",
-      "matched_on": "minimum wage",
-      "method": "keyword rules"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": null,
-      "severity": "medium",
-      "headline": "Minimum wage commission to meet next week as T\u00fcrk-\u0130\u015f decision looms - hrme.economictimes.indiatimes.com",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOHdEU0o0Ull0VDV1ZkNwZV95WDNzRm80VXJrdEY0cHpDVExRSmRvYnlQUmtpZnc0d2dxQ3p1bnlfdzcyaW9ndm5ZOE8zZERYNEhKaVJqOFRYdWx4MDlxSk82XzNNRTFWaWJtblp4TF9VWkh1MXlOLW5Lc0ItMHpqN3BqczdiUkJWN3ZrZTk5V0RjNHpLT3FxMVFCNFhKTDFlbzJwN2dST3pBVGZiQm1fbXlGelN0RVI5UXFESV9jSDFydXNqWGJBU0FIdzHSAdIBQVVfeXFMTklsYldyQVFkYzVIUVRBNUZxbkZkRUR1eTM4aGQyMVFsR3BCRzdydnlZN3pXOU9PTG1RQmotSWF3ME14UEZjb2I3VlRMUzhYZmtwWW1qQkZQVWpNWTBRTVlQOEdkVGFaem11Nmk3VUsxSGo2b2NEUXlDajR3MG5zUFM5WXRIMkxXV0pQTXh1TS1GYVN4em5YV1lQQWZyY0tETXAxOUducl9QakdiRS1LUXZvVko1UXdid0JtOUJfZWtBNEhkY1QyZEoxRHNxWWlPOTV3?oc=5",
-      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "matched_on": "minimum wage",
-      "method": "keyword rules"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": null,
-      "severity": "medium",
-      "headline": "2027 Minimum Wage Talks Begin: Five Scenarios Ranging from 28.4% to 35% on the Table - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwam50MjB1bmRmVjQybDVFNkQyc1dmV3JkaUhXcnA0c3p5RzVqM25IcEJCNU5qeE5ndHdubW9YbVo5NDFLd3plX1pqaEVFSEtOTXNrOGhWSDZzZGU4NWFTNUR3emJwMHFNdjN0cElpX0YwUVNhdnc?oc=5",
-      "published": "Wed, 09 Dec 2026 07:25:00 GMT",
-      "matched_on": "minimum wage",
-      "method": "keyword rules"
-    },
-    {
-      "risk_factor": "Turkey minimum wage increase",
-      "materials": [
-        "PP",
-        "PA6",
-        "Steel"
-      ],
-      "value": null,
-      "severity": "medium",
-      "headline": "All eyes are on the minimum wage increase! There are 3 separate options on the table. - Haberler.com",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM3R1ZUZuQWFsd3FSdVFBUVRNWWlHS3hmek1mOGo4Ym1zdFlIT1Z0aUZuRXR4UnN6b0h6eDNuc1hOemxjSjJhMTlSLUJxay1kYV9zMTZxSkJXOHg1eHY5ZmZkSXppOVoyTjRzajBsRkYtZDhGMVFQU1BrV3BhOXlaN25KYUhkY3M?oc=5",
-      "published": "Wed, 09 Dec 2026 08:25:11 GMT",
-      "matched_on": "minimum wage",
       "method": "keyword rules"
     },
     {
@@ -196,10 +109,55 @@
       ],
       "value": null,
       "severity": "medium",
-      "headline": "Resin prices surge across the board amid global supply disruption - Plastics News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGY4QmpNU3c3T1NRb2k2LVo1LWZqOXhObklSMEs5SEJGRHFWSlk5NFVnTFpQSElPcXBYUTc4YTYxbnpXSW1zWERac2JleUYzV244WWZJMEdIYnptSGlyenU4U1h3QUhZVi1zRG1DWVp2dDRUb1NxX3FsZ2N2ZnhpZUdvblpVWnJMYkpXODhBZXpxOFVLcUlLZk9LTmJ4R0M3TXM3TGl0Y2o4WklLNTd0eEJ3MFZ3R1RjRkE?oc=5",
-      "published": "Tue, 21 Apr 2026 07:00:00 GMT",
-      "matched_on": "supply disruption",
+      "headline": "How Russia's 3-Month Chemical Export Ban Reveals a Supply Crisis With Military Stakes - UNITED24 Media",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSlduWUhfNGR4TGc4QWU2eWVKVkpPbjZOS3dEam5hdjBCT0h6MDlWeV9UckhSQWk3QlNJVHNiMFhfb21weUpNLXlHbjlNYjFkbFUwUW1BTUNEODRTYXdSMjV5Q1hWemxENmx1TVdWTmF4TGs0amFlUnh3bXo0alFNeTBwUlhMX1BkcW5PTU16cnZBVWVDN0w0R1dkUUFCak9rMVVnUUFzZktSY19LTU0yTGtZbkIwajZUTXZBUFJ3OA?oc=5",
+      "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+      "matched_on": "export ban",
+      "method": "keyword rules"
+    },
+    {
+      "risk_factor": "Geopolitical supply disruption",
+      "materials": [
+        "Steel",
+        "PA6",
+        "PP"
+      ],
+      "value": null,
+      "severity": "medium",
+      "headline": "EU Lawmakers Back Alumina Sanctions Push - Organized Crime and Corruption Reporting Project | OCCRP",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54Tmt4ZTF6aUxBcTNMbGhmamdjdHNzdmtVYjZ5Uk5kbnFoS215ZHEyMVRCbjBKZGxGYjVma3QwVm5lVHpTUG00NWdyTl9SdV8zdXUtcmNfUHZxb1U3V1R6cHV4bk1oaHUxYnZMYVVkUnlvaUdxcjk5bm5R?oc=5",
+      "published": "Wed, 08 Jul 2026 07:00:00 GMT",
+      "matched_on": "sanction",
+      "method": "keyword rules"
+    },
+    {
+      "risk_factor": "Geopolitical supply disruption",
+      "materials": [
+        "Steel",
+        "PA6",
+        "PP"
+      ],
+      "value": null,
+      "severity": "medium",
+      "headline": "China issues temporary helium export ban as Iran war strains global supplies - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNm42Tzk1R25tR2prX1ZydFZ5OWFvM0JyMkI3Yk5aRWFYdHJNbVExRGRfa2ZjR0NPTE5qSGEzRjNrWDhoU0Rtd1NCeGwyN1ZJbWNwalVVZG85TGpBNGNwM3ZabkRkVmM2eV84aHJWckFodG9NVVNSeHBOcHU3SjRFRExuNzBPYURKM1hEYzhPbEFZWEdRM2ZzcVd3VktWTzE1UDBpY01n0gGmAUFVX3lxTFBEczhpNER1TjdhdTllSnNvNDY3X0pwY0hPTXM0Q2YzYjZ2MTcyN1czdlVlcks0Umx2dmctaU4xOVVndEk5Q3EwVTFlQklsc1hTOE5odGFCNU5ldlZuRURoUDJpM3c3TVJBSmpZTDFPby1HcjgxMXBPOWZXUU9jNUtDeURxVzd2STFHTXFtNUlIcjNDakNKeTdWTzVBTTZXeTI4WXE1Z3c?oc=5",
+      "published": "Fri, 10 Jul 2026 07:00:00 GMT",
+      "matched_on": "export ban",
+      "method": "keyword rules"
+    },
+    {
+      "risk_factor": "Geopolitical supply disruption",
+      "materials": [
+        "Steel",
+        "PA6",
+        "PP"
+      ],
+      "value": null,
+      "severity": "medium",
+      "headline": "Aughinish Alumina dodges proposed EU sanctions as 22nd Russia package takes shape - AL Circle",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWxuWjFDMERSelhSUXlXX3Zwd2hhcDNkWmVRR3VSR1g3OENEMmU0ZHRUdzdZOENFTVZmbExqbWlEUEtpRjFyWHRjS05HZnA1c3JOTDBkTXNVMnVOM2x4R2JOZWRLeElFZll4aFZnOFVDWFVNbDVvM055Ui1CaEU1X3FSZXVsZlFmN2ozdFRCb2liWkJjSFN4WEN5OXRJS3M1dnBvaGtaUEs1SnlGZTI2U1JsM1pXQ2dCaUE?oc=5",
+      "published": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "matched_on": "sanction",
       "method": "keyword rules"
     }
   ],
@@ -219,10 +177,10 @@
       "method": "keyword rules"
     },
     "Steel": {
-      "risk_factor": "Turkey minimum wage increase",
+      "risk_factor": "Geopolitical supply disruption",
       "value": null,
       "severity": "medium",
-      "headline": "Businesses warned against price hikes as T\u00fcrkiye's minimum wage talks go on - Daily Sabah",
+      "headline": "How Russia's 3-Month Chemical Export Ban Reveals a Supply Crisis With Military Stakes - UNITED24 Media",
       "method": "keyword rules"
     }
   }
