@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:30:36+00:00",
+  "generated_at": "2026-12-23T12:06:04+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,7 +67,7 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-22T12:30:36+00:00",
+    "generated_at": "2026-12-23T12:06:04+00:00",
     "classification_method": "keyword rules",
     "exchange_rate": {
       "available": true,
@@ -75,14 +75,28 @@
       "pair": "USD/TRY",
       "rate": 51.467,
       "rate_date": "2026-12-22",
-      "reference_rate": 50.4936,
-      "reference_date": "2026-11-20",
-      "change_pct": 1.93,
+      "reference_rate": 50.6026,
+      "reference_date": "2026-11-23",
+      "change_pct": 1.71,
       "lookback_days": 30,
       "is_risk": false
     },
-    "headlines_screened": 24,
+    "headlines_screened": 17,
     "findings": [
+      {
+        "risk_factor": "Red Sea shipping disruption",
+        "materials": [
+          "PA6",
+          "PP"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRVBwMWVxbFNyS2UwSGYzTXFROUt0cERQdjlmaVNVcjJmb3JTbVptaUNGQTN3TXlaNjZHVzZZekpwV0VPUk5uZW9kMkgtcXZwOG5hN1lmNzJ1OEl0WTB1bG12VmlmLUlQQTEyVGZzWjRaSllpcHBtdjhEeWNsSE5hRENXRDc5MzFYdUhXS2NmRG16NzZIdFI1emRZZjZhdlplWmowbF9GOE1qTjFyZy13Y1Bta0gwSFh4MEt2U0dmck5fWW9NbkhWWDB4R3BvNjhqcFRZdmh5RXduX3FuMm5MemZGYw?oc=5",
+        "published": "Thu, 05 Nov 2026 12:25:01 GMT",
+        "matched_on": "red sea",
+        "method": "keyword rules"
+      },
       {
         "risk_factor": "Red Sea shipping disruption",
         "materials": [
@@ -105,10 +119,10 @@
         ],
         "value": null,
         "severity": "medium",
-        "headline": "Asia\u2013US East Coast ocean freight rates top $10,000, up 300% from a year ago - FreightWaves",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2p4MFduR0pmX25iWjI2bFFnYXRBZHZOYXNOaGxZYWs5RXFveWFFd1pCUlhtY0hINkRBS0pQQ0VsMWxlNFBULUZ5MXdhN3p6NWNqUl8taWVqMFlGeWVHclNIN1o2Sno4Z0I4RkdHZnRkckFXNGF3bVF5czQ5WUdqa19TQURzUkpTRG1sem1CRkpMLWxyekxXU082VFF0T180a1p5YUZ0QnU?oc=5",
-        "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-        "matched_on": "freight rate",
+        "headline": "Why container rates are climbing despite cooling demand - FreightWaves",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2hja1JPTF9ULU5jdUtib0pSTTZidi1PYkJsbFBMU2tLekc1RHlnQ3FvVmRuTTF3YUNRdGZ3b2lBcDYxaG9aajFiYjV5SFItNkhUSVQxTkJfaXdOMDhsMjgyUU1LRXo0am9WenVPS0tqakJEWk5EX0RnUmNiMncyeGswRmNBZTc5UF9adEY3cW9hcW8?oc=5",
+        "published": "Thu, 29 Oct 2026 07:00:00 GMT",
+        "matched_on": "container rate",
         "method": "keyword rules"
       },
       {
@@ -140,33 +154,18 @@
         "method": "keyword rules"
       },
       {
-        "risk_factor": "Turkey minimum wage increase",
+        "risk_factor": "Geopolitical supply disruption",
         "materials": [
-          "PP",
+          "Steel",
           "PA6",
-          "Steel"
+          "PP"
         ],
         "value": null,
         "severity": "medium",
-        "headline": "T\u00fcrkiye set to kick off minimum wage negotiations for 2027 - Daily Sabah",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejVuck5mbVhTNFBRLVl0SlM3QkNlcTFFMV9neHY3MlU4MGlhUVRqQmQzV3oyT3BNWnFDOU1sTGpFVW01d0I2NTJBdkFxeWZBS09OWHR2VXBvVUdvby1DTzFQTHhmc0dCeXozVW5UX1BmTVhaSkc2ZzZZNjFnQUNkUjItUVduZWUyMlBrRGNPWlNNZWg4YnJGcjhmRzg1cGpFTzk1Ug?oc=5",
-        "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-        "matched_on": "minimum wage",
-        "method": "keyword rules"
-      },
-      {
-        "risk_factor": "Turkey minimum wage increase",
-        "materials": [
-          "PP",
-          "PA6",
-          "Steel"
-        ],
-        "value": null,
-        "severity": "medium",
-        "headline": "T\u00fcrkiye opens 2027 minimum wage negotiations - H\u00fcrriyet Daily News",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3RMNjR1UnN0Mmw5TjZJalJVYjExOGJRdHdwMkJKZW42Q18xYVNpRjNTR3FBUEM0RWZIUmJ6V2o5S0l0dUY5QlhsNWlaRDcyVmtzR2RjVEZKMmd3b0dCQVRLV09ydEprTC1WU0RxUHFUeEdxNDNyZzMweks0U3ZSeTBTSHk2QWpjSHFkNjNB?oc=5",
-        "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-        "matched_on": "minimum wage",
+        "headline": "How Russia's 3-Month Chemical Export Ban Reveals a Supply Crisis With Military Stakes - UNITED24 Media",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSlduWUhfNGR4TGc4QWU2eWVKVkpPbjZOS3dEam5hdjBCT0h6MDlWeV9UckhSQWk3QlNJVHNiMFhfb21weUpNLXlHbjlNYjFkbFUwUW1BTUNEODRTYXdSMjV5Q1hWemxENmx1TVdWTmF4TGs0amFlUnh3bXo0alFNeTBwUlhMX1BkcW5PTU16cnZBVWVDN0w0R1dkUUFCak9rMVVnUUFzZktSY19LTU0yTGtZbkIwajZUTXZBUFJ3OA?oc=5",
+        "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+        "matched_on": "export ban",
         "method": "keyword rules"
       }
     ]
@@ -188,7 +187,7 @@
         "risk_factor": "Red Sea shipping disruption",
         "value": null,
         "severity": "medium",
-        "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
+        "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
         "method": "keyword rules"
       },
       "signal": "Buy now",
@@ -251,7 +250,7 @@
         "risk_factor": "Red Sea shipping disruption",
         "value": null,
         "severity": "medium",
-        "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
+        "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
         "method": "keyword rules"
       },
       "signal": "Buy now",
@@ -311,10 +310,10 @@
       "driver_value": "High severity",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Turkey minimum wage increase",
+        "risk_factor": "Geopolitical supply disruption",
         "value": null,
         "severity": "medium",
-        "headline": "T\u00fcrkiye set to kick off minimum wage negotiations for 2027 - Daily Sabah",
+        "headline": "How Russia's 3-Month Chemical Export Ban Reveals a Supply Crisis With Military Stakes - UNITED24 Media",
         "method": "keyword rules"
       },
       "signal": "Delay",
