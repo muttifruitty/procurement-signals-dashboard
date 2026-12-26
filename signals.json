@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:00:10+00:00",
+  "generated_at": "2026-12-26T11:31:56+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,92 +67,22 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-25T12:00:10+00:00",
+    "generated_at": "2026-12-26T11:31:56+00:00",
     "classification_method": "keyword rules",
     "exchange_rate": {
       "available": true,
       "source": "Turkish central bank daily reference rate",
       "pair": "USD/TRY",
-      "rate": 51.5072,
-      "rate_date": "2026-12-24",
-      "reference_rate": 50.6441,
-      "reference_date": "2026-11-25",
-      "change_pct": 1.7,
+      "rate": 51.5492,
+      "rate_date": "2026-12-25",
+      "reference_rate": 50.6777,
+      "reference_date": "2026-11-26",
+      "change_pct": 1.72,
       "lookback_days": 30,
       "is_risk": false
     },
     "headlines_screened": 24,
     "findings": [
-      {
-        "risk_factor": "Red Sea shipping disruption",
-        "materials": [
-          "PA6",
-          "PP"
-        ],
-        "value": null,
-        "severity": "medium",
-        "headline": "Global Container Freight Rates Rise for Fourth Consecutive Week - \uc870\uc120\uc77c\ubcf4",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQVgyME9YY005UUVvMTNmVm0ybnJ3TXVoMGRnZFJnMExfaUVjWS1NZTBFYW5VRjh1MEdMR3JmYXZnM1A0VGt3TFZaeHppcW5UbFB4Y2l0dzllWnJrV3RHaUtkOWswMmRxUWZSYjVsRDFaZlBpU2xzMjNkY2NJVGZHWjZKU0VKRjJa?oc=5",
-        "published": "Thu, 24 Dec 2026 06:24:47 GMT",
-        "matched_on": "freight rate",
-        "method": "keyword rules"
-      },
-      {
-        "risk_factor": "Red Sea shipping disruption",
-        "materials": [
-          "PA6",
-          "PP"
-        ],
-        "value": null,
-        "severity": "medium",
-        "headline": "Xeneta Summit: Analysts forecast ocean freight spot rates to fall 30% in 2027 as Red Sea return sees capacity flooding back - Xeneta",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRVBwMWVxbFNyS2UwSGYzTXFROUt0cERQdjlmaVNVcjJmb3JTbVptaUNGQTN3TXlaNjZHVzZZekpwV0VPUk5uZW9kMkgtcXZwOG5hN1lmNzJ1OEl0WTB1bG12VmlmLUlQQTEyVGZzWjRaSllpcHBtdjhEeWNsSE5hRENXRDc5MzFYdUhXS2NmRG16NzZIdFI1emRZZjZhdlplWmowbF9GOE1qTjFyZy13Y1Bta0gwSFh4MEt2U0dmck5fWW9NbkhWWDB4R3BvNjhqcFRZdmh5RXduX3FuMm5MemZGYw?oc=5",
-        "published": "Thu, 05 Nov 2026 12:25:01 GMT",
-        "matched_on": "red sea",
-        "method": "keyword rules"
-      },
-      {
-        "risk_factor": "Red Sea shipping disruption",
-        "materials": [
-          "PA6",
-          "PP"
-        ],
-        "value": null,
-        "severity": "medium",
-        "headline": "Why container rates are climbing despite cooling demand - FreightWaves",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2hja1JPTF9ULU5jdUtib0pSTTZidi1PYkJsbFBMU2tLekc1RHlnQ3FvVmRuTTF3YUNRdGZ3b2lBcDYxaG9aajFiYjV5SFItNkhUSVQxTkJfaXdOMDhsMjgyUU1LRXo0am9WenVPS0tqakJEWk5EX0RnUmNiMncyeGswRmNBZTc5UF9adEY3cW9hcW8?oc=5",
-        "published": "Thu, 29 Oct 2026 07:00:00 GMT",
-        "matched_on": "container rate",
-        "method": "keyword rules"
-      },
-      {
-        "risk_factor": "Red Sea shipping disruption",
-        "materials": [
-          "PA6",
-          "PP"
-        ],
-        "value": null,
-        "severity": "medium",
-        "headline": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty - UN Trade and Development (UNCTAD)",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkJWZ25BZ19sUDVrTU5Pb0g5NHpHZFNNV0V3RXJ2WDFoTjUzWlRvYzNtZ29XRXVDdEFBb1B0NEMtX3FsRU91NnU0aVJMcWhvUjExc2toQ0xyVGNHellEc3JWNjdWWHJxLWNaaFFUbUJxd05VX1BTRkw4c05aU3kwTUVNWEZrWlJ4d0dtdzlSaVp4dlU2cE1XYkh2ekU1dTR5Tk9YNjVrd2ZwdFdf?oc=5",
-        "published": "Thu, 26 Nov 2026 08:00:00 GMT",
-        "matched_on": "shipping disruption",
-        "method": "keyword rules"
-      },
-      {
-        "risk_factor": "Red Sea shipping disruption",
-        "materials": [
-          "PA6",
-          "PP"
-        ],
-        "value": null,
-        "severity": "medium",
-        "headline": "Red Sea overcapacity looms as ocean container spot rates still 50% above year-ago - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnJaNHhNS29TelgtYy1fSWF6cVY2cUpnakJTTnIyTjNRaEFCQjNPa1JVSUdtODB5ejF1UnZWWVRHZkd1cGdZOVVOcHJFd0JITkhNb1lJTzBzVEJFYnM3RmxRUmhGNHRCZUxVN3FDd3UzQ0FtQW1acjhQN1BqNU95cUpPcmkxMHRVUWFNLV9xNGJWdGt2Y3hGaWZNdHRQRUs3RE9icw?oc=5",
-        "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-        "matched_on": "red sea",
-        "method": "keyword rules"
-      },
       {
         "risk_factor": "Turkey minimum wage increase",
         "materials": [
@@ -166,6 +96,81 @@
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JMTkwMmVVLW41R28wMGN4aWZxMDdBVGxHbzd3NzVlMlRnY3VnbDVjYzVVT09zVW5CaWdfbTU2N1pZUF9NYjNkcS13MTVsQU9h0gHGAUFVX3lxTE9fNzRoTjdqdlpnemFUX0w5X0NzMThJalE0NmJaUXdhN0otWW1FdjBuMF96ck9FZGQ0cUFaVHZQRkhBSTd1SnkzRnMtTWFrT0djR3hvRUZiQ2x5clNOUmptQ2ZvWVVtMWc3MEZRYkhaYnB6Wkw5QXF5WVlkV2dtZXJPNFM3dzJXeThabE9aSUM0cjlqWEtBaVhvQ2l2c05sWEdURWdsNnQ2VzNkM3VjWVkzZTRucTZ0VXh3T1JDeUFWcGVyOC1yZw?oc=5",
         "published": "Wed, 23 Dec 2026 14:11:54 GMT",
         "matched_on": "minimum wage",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Turkey minimum wage increase",
+        "materials": [
+          "PP",
+          "PA6",
+          "Steel"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation | Daily Sabah - Daily Sabah",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F0gG0AUFVX3lxTE5vYmx6NjY3ZG1ER25kYVZDT0JoeDk3NzdpQ3VTMlRvNjdhWXAxLWRLZTBaY1JuQmlWTHA5QnpzMkxZcFN6SnFwMklRSDlxWXVueEUtRF8wdHg2clRnY2ZZVGpfZlNLdElPS0JzXzhhUkoxaDROWUNENFhTN015eERjTHdqYXR1a2IxQVNRcTl6T0VXaFhWcVF0VXIyVnlLbHhLUC1DWFJ1N3JrT2tGT3V1NXNYcg?oc=5",
+        "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "matched_on": "minimum wage",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Turkey minimum wage increase",
+        "materials": [
+          "PP",
+          "PA6",
+          "Steel"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Turkey Increases Monthly Minimum Wage by 30% for Next Year - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWExmejNjWE82N1VnLWkzdnVBSnFVWlJyLU5SS28tNk5DSFp2TXFIQzhzdjUzRHY5MmRlUHZGVE9kZ3FZLTdzSkNWVFNYQWVISklVbkN4THc1cnJlSWtHTzlkalBwU0RyR3VVcGpldldXYWt1bjBpWFhxUmtoR3hTRFAyNmJ2V1lIdVRvUEx1NDcwU242d3cxakcxU1JkTUwtRmI0?oc=5",
+        "published": "Tue, 22 Dec 2026 17:47:13 GMT",
+        "matched_on": "minimum wage",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Turkey minimum wage increase",
+        "materials": [
+          "PP",
+          "PA6",
+          "Steel"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "T\u00fcrkiye opens 2027 minimum wage negotiations - H\u00fcrriyet Daily News",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3RMNjR1UnN0Mmw5TjZJalJVYjExOGJRdHdwMkJKZW42Q18xYVNpRjNTR3FBUEM0RWZIUmJ6V2o5S0l0dUY5QlhsNWlaRDcyVmtzR2RjVEZKMmd3b0dCQVRLV09ydEprTC1WU0RxUHFUeEdxNDNyZzMweks0U3ZSeTBTSHk2QWpjSHFkNjNB?oc=5",
+        "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "matched_on": "minimum wage",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Turkey minimum wage increase",
+        "materials": [
+          "PP",
+          "PA6",
+          "Steel"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Minimum wage officially announced in T\u00fcrkiye: Will Cyprus face a new wave of price increases? - Bug\u00fcn K\u0131br\u0131s",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYVdqN3BtS2QwcC1lODFiby1vdnRFN2kzZEFJVnBaOHdYMVZMMkYxOTU3MExvS2ljLU5NRXU5T09wQUVGNWpiWVVYZ3FQcURZa1NIdy15eHgtYkdHaUQtbUNmek14YVE1RTZOYnE5NDZ0dWprR280VDhDOWhuMmZQa0lTWG5pdnVnV2F4U3FTbnctOFg0TUtnTFFSbw?oc=5",
+        "published": "Fri, 25 Dec 2026 05:40:24 GMT",
+        "matched_on": "minimum wage",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Geopolitical supply disruption",
+        "materials": [
+          "Steel",
+          "PA6",
+          "PP"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Beijing Weighs Full Rare Earths Export Ban in Retaliation Against Chip Act, Putting Global Semiconductor Supply Chain on Alert - BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4RXQ2dzJ3T2Z4WXhhV0ZoSk1UWVQzUmZ3TTVIeEE2Y3c1cl9SelFnenVhdDllTDJSTl9qSGRuSjAxWnRVRFhqLTItTWQ0RXRIQmxjemlWZ3ZFVUVrMGtuZ25kcF93RTFvaVhhaHZLSlVoa042VVE?oc=5",
+        "published": "Wed, 23 Dec 2026 14:25:00 GMT",
+        "matched_on": "export ban",
         "method": "keyword rules"
       }
     ]
@@ -184,10 +189,10 @@
       "driver_value": "+15%",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Red Sea shipping disruption",
+        "risk_factor": "Turkey minimum wage increase",
         "value": null,
         "severity": "medium",
-        "headline": "Global Container Freight Rates Rise for Fourth Consecutive Week - \uc870\uc120\uc77c\ubcf4",
+        "headline": "Turkey\u2019s minimum wage hike sparks backlash from opposition, unions and Erdo\u011fan ally - Turkish Minute",
         "method": "keyword rules"
       },
       "signal": "Buy now",
@@ -247,10 +252,10 @@
       "driver_value": "Freight costs +20%",
       "driver_origin": "dataset",
       "detected_risk": {
-        "risk_factor": "Red Sea shipping disruption",
+        "risk_factor": "Turkey minimum wage increase",
         "value": null,
         "severity": "medium",
-        "headline": "Global Container Freight Rates Rise for Fourth Consecutive Week - \uc870\uc120\uc77c\ubcf4",
+        "headline": "Turkey\u2019s minimum wage hike sparks backlash from opposition, unions and Erdo\u011fan ally - Turkish Minute",
         "method": "keyword rules"
       },
       "signal": "Buy now",
