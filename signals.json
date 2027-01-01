@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:57:30+00:00",
+  "generated_at": "2027-01-01T13:29:20+00:00",
   "source_file": "procurement_dataset.csv",
   "as_of": "2026-07-01",
   "scope": {
@@ -67,7 +67,7 @@
   "market_monitor": {
     "available": true,
     "drives_decision": false,
-    "generated_at": "2026-12-31T12:57:29+00:00",
+    "generated_at": "2027-01-01T13:29:20+00:00",
     "classification_method": "keyword rules",
     "exchange_rate": {
       "available": true,
@@ -75,14 +75,101 @@
       "pair": "USD/TRY",
       "rate": 51.6922,
       "rate_date": "2026-12-31",
-      "reference_rate": 50.838,
-      "reference_date": "2026-12-01",
-      "change_pct": 1.68,
+      "reference_rate": 50.8592,
+      "reference_date": "2026-12-02",
+      "change_pct": 1.64,
       "lookback_days": 30,
       "is_risk": false
     },
-    "headlines_screened": 0,
-    "findings": []
+    "headlines_screened": 24,
+    "findings": [
+      {
+        "risk_factor": "Red Sea shipping disruption",
+        "materials": [
+          "PA6",
+          "PP"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Container Freight Rates Rise as Oversupply Risks Grow - Global Trade Magazine",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWURQd1ZVTHVaeVFCLWV1TTBTTnNBS1V2ME1LOG1iMkRHMUdsejVoS05HalByMTRCenJxVjlNS1F1MUx5NWZIQ2cyYzZOVlJyMS1QLUc1WWtyaWRDZk1Zd0hIOVZ0ZVZLMG9ZM01QbDJzbGk0amhFZHhYaGpTOUZYVVpWWVFuZkM2TlVneGdB?oc=5",
+        "published": "Wed, 30 Dec 2026 09:04:02 GMT",
+        "matched_on": "freight rate",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Red Sea shipping disruption",
+        "materials": [
+          "PA6",
+          "PP"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "T3ex: Red Sea Crisis Unresolved, Container Freight Rates to Stay Elevated Through at Least September; Air Freight Q3 Even Stronger - finance.biggo.com",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kQjB4ckFaQjdsQnZ2bERRbGZZeFJQTHl4YlpKQVpabWJFSWxVUUlRakVlZGl5QnpJME1yd2lqdEdTaDgtYkRYRzFXSGZIU0g3UENwS1RTbmtZNm41TEtsNldiSWdRbzJFT1JlSzctWjF3Sks5aFE?oc=5",
+        "published": "Mon, 28 Dec 2026 21:52:36 GMT",
+        "matched_on": "red sea",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Red Sea shipping disruption",
+        "materials": [
+          "PA6",
+          "PP"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook - Kuehne+Nagel",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUTZuOWE1ZEFaUmlqQnc5YU1uUjk5WGllR0w1NzJfbkNWSnYwbDZWMGkwRzZtNVJlQlJiV2k5RnJGWjBSNy1XWWtwQXRBLTFZSVEzZXU5S2haOFdpaGswSkJiMi1xWnRSVjVnd2dwZVNNZ1Z0MUtLY0tfUFRBRkRmMV83V1J4YnhJZGFvYXR3?oc=5",
+        "published": "Fri, 25 Dec 2026 09:00:00 GMT",
+        "matched_on": "red sea",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Red Sea shipping disruption",
+        "materials": [
+          "PA6",
+          "PP"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Global Container Freight Rates Rise for Fourth Consecutive Week - \uc870\uc120\uc77c\ubcf4",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQVgyME9YY005UUVvMTNmVm0ybnJ3TXVoMGRnZFJnMExfaUVjWS1NZTBFYW5VRjh1MEdMR3JmYXZnM1A0VGt3TFZaeHppcW5UbFB4Y2l0dzllWnJrV3RHaUtkOWswMmRxUWZSYjVsRDFaZlBpU2xzMjNkY2NJVGZHWjZKU0VKRjJa?oc=5",
+        "published": "Thu, 24 Dec 2026 06:24:47 GMT",
+        "matched_on": "freight rate",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Turkey minimum wage increase",
+        "materials": [
+          "PP",
+          "PA6",
+          "Steel"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "Turkey\u2019s minimum wage hike sparks backlash from opposition, unions and Erdo\u011fan ally - Turkish Minute",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc2pycHB6dFpuZnBYQXRhd2FmNmM2T2tlRy1fNjVEM05lemJZZGVmRWkwZXBVdTNKZmhUdkYxNTZlR21mVW1mTmlxdzI4blREeHZNdm5TR3F3ZUoxSHM3eFg4Q3lqYlZ5WjgtZjNpRmltVjFqc3c1R0J3N0tobVNhdHNVVFk1THlpN0QtSVNXOUdYbWRpZHdhbThOcHMtVnlVcV9OSWFXZXdxUl9wMExJcjRtNWlxMkJiZjNwU09ralfSAcYBQVVfeXFMT183NGhON2p2Wmd6YVRfTDlfQ3MxOElqUTQ2YlpRd2E3Si1ZbUV2MG4wX3pyT0VkZDRxQVpUdlBGSEFJN3VKeTNGcy1NYWtPR2NHeG9FRmJDbHlyU05Sam1DZm9ZVW0xZzcwRlFiSFpicHpaTDlBcXlZWWRXZ21lck80Uzd3Mld5OFpsT1pJQzRyOWpYS0FpWG9DaXZzTmxYR1RFZ2w2dDZXM2QzdWNZWTNlNG5xNnRVeHdPUkN5QVZwZXI4LXJn?oc=5",
+        "published": "Wed, 23 Dec 2026 14:11:54 GMT",
+        "matched_on": "minimum wage",
+        "method": "keyword rules"
+      },
+      {
+        "risk_factor": "Turkey minimum wage increase",
+        "materials": [
+          "PP",
+          "PA6",
+          "Steel"
+        ],
+        "value": null,
+        "severity": "medium",
+        "headline": "T\u00fcrkiye opens 2027 minimum wage talks without labor representation | Daily Sabah - Daily Sabah",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG5IOVJwdUFLdGZFdG5pSDJTNDdoV3ZNcFlZSWk2Q2ZSUmIxS3FlV0NybXRMN1hPZUJlbWJrdlptRjZmamNEbktVZHBZOWtNOXBiWU5sci1Qb283Tkt0R3NEMXR1Zk54dktkYm1NN1BLMXUzSnZDZnh5NlVWZnk2UEo1MHpSVmxabUVqZGhTcmRrZnNENkdRdE9JYXpHbUhfbm9yRUk5M1A3Q09FQ19F0gG0AUFVX3lxTE5vYmx6NjY3ZG1ER25kYVZDT0JoeDk3NzdpQ3VTMlRvNjdhWXAxLWRLZTBaY1JuQmlWTHA5QnpzMkxZcFN6SnFwMklRSDlxWXVueEUtRF8wdHg2clRnY2ZZVGpfZlNLdElPS0JzXzhhUkoxaDROWUNENFhTN015eERjTHdqYXR1a2IxQVNRcTl6T0VXaFhWcVF0VXIyVnlLbHhLUC1DWFJ1N3JrT2tGT3V1NXNYcg?oc=5",
+        "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+        "matched_on": "minimum wage",
+        "method": "keyword rules"
+      }
+    ]
   },
   "signals": [
     {
@@ -97,7 +184,13 @@
       "driver": "Turkey minimum wage increase",
       "driver_value": "+15%",
       "driver_origin": "dataset",
-      "detected_risk": null,
+      "detected_risk": {
+        "risk_factor": "Red Sea shipping disruption",
+        "value": null,
+        "severity": "medium",
+        "headline": "Container Freight Rates Rise as Oversupply Risks Grow - Global Trade Magazine",
+        "method": "keyword rules"
+      },
       "signal": "Buy now",
       "reasoning": "Local conversion costs rise with the wage increase, so current price levels will not hold.",
       "sentiment": "positive",
@@ -154,7 +247,13 @@
       "driver": "Red Sea shipping disruption",
       "driver_value": "Freight costs +20%",
       "driver_origin": "dataset",
-      "detected_risk": null,
+      "detected_risk": {
+        "risk_factor": "Red Sea shipping disruption",
+        "value": null,
+        "severity": "medium",
+        "headline": "Container Freight Rates Rise as Oversupply Risks Grow - Global Trade Magazine",
+        "method": "keyword rules"
+      },
       "signal": "Buy now",
       "reasoning": "Freight costs are surging and will feed into local list prices with a delay.",
       "sentiment": "positive",
@@ -211,7 +310,13 @@
       "driver": "Geopolitical supply disruption",
       "driver_value": "High severity",
       "driver_origin": "dataset",
-      "detected_risk": null,
+      "detected_risk": {
+        "risk_factor": "Turkey minimum wage increase",
+        "value": null,
+        "severity": "medium",
+        "headline": "Turkey\u2019s minimum wage hike sparks backlash from opposition, unions and Erdo\u011fan ally - Turkish Minute",
+        "method": "keyword rules"
+      },
       "signal": "Delay",
       "reasoning": "Market volatility is extreme, so committing now risks buying at a peak.",
       "sentiment": "negative",
